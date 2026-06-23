@@ -1,0 +1,12 @@
+{
+  "name": "lore",
+  "owner": { "name": "beeaen" },
+  "plugins": [
+    {
+      "name": "lore",
+      "source": "./",
+      "description": "Honest, persistent codebase memory MCP (curated notes + a partial navigation index).",
+      "version": "0.1.0"
+    }
+  ]
+}

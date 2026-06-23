@@ -1,0 +1,17 @@
+[project]
+name = "lore-mcp"
+version = "0.1.0"
+description = "Lore — honest, persistent codebase memory for coding agents: curated knowledge notes plus a navigation index that never pretends to be complete."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2"]
+
+[project.scripts]
+lore = "lore_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lore_mcp"]

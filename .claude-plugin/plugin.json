@@ -1,0 +1,16 @@
+{
+  "name": "lore",
+  "version": "0.1.0",
+  "description": "Lore — honest, persistent codebase memory: curated notes plus a partial navigation index that flags staleness and points to grep for completeness.",
+  "author": { "name": "beeaen" },
+  "homepage": "https://github.com/beeaen/lore",
+  "repository": "https://github.com/beeaen/lore",
+  "license": "MIT",
+  "keywords": ["mcp", "codebase", "memory", "knowledge"],
+  "mcpServers": {
+    "lore": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/beeaen/lore", "lore"]
+    }
+  }
+}
